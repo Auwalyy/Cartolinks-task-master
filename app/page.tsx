@@ -21,19 +21,7 @@ import Navbar from "@/components/Navbar";
 // ---------------- Hero Carousel ----------------
 const slides = [
   {
-    image: "/hero1.jpg",
-    title: "WAN 2.2 Image generation",
-    desc: "Generate complex images with the brand new and powerful WAN 2.2 model. Exceptional prompt adherence and ultra-realistic textures.",
-    button: "Try WAN 2.2",
-  },
-  {
-    image: "/hero2.jpg",
-    title: "Open Source Model",
-    desc: "Meet FLUX.1 Krea model. Download weights, read insights or generate with it in Krea Images.",
-    button: "Explore FLUX",
-  },
-  {
-    image: "/hero1.jpg",
+    image: "/image1.jpg",
     title: "WAN 2.2 Image generation",
     desc: "Generate complex images with the brand new and powerful WAN 2.2 model. Exceptional prompt adherence and ultra-realistic textures.",
     button: "Try WAN 2.2",
@@ -51,7 +39,19 @@ const slides = [
     button: "Try WAN 2.2",
   },
   {
-    image: "/hero1.jpg",
+    image: "/image2.jpg",
+    title: "Open Source Model",
+    desc: "Meet FLUX.1 Krea model. Download weights, read insights or generate with it in Krea Images.",
+    button: "Explore FLUX",
+  },
+  {
+    image: "/image1.jpg",
+    title: "WAN 2.2 Image generation",
+    desc: "Generate complex images with the brand new and powerful WAN 2.2 model. Exceptional prompt adherence and ultra-realistic textures.",
+    button: "Try WAN 2.2",
+  },
+  {
+    image: "/image2.jpg",
     title: "Open Source Model",
     desc: "Meet FLUX.1 Krea model. Download weights, read insights or generate with it in Krea Images.",
     button: "Explore FLUX",
